@@ -1,0 +1,842 @@
+[
+    {
+        "id": "faq_001_v1",
+        "text": "Appshala is a learning platform made for Anganwadi centres. It brings together Jadui Pitara and Aadharshila content with videos, 3D models, and AR to make teaching simple, interactive, and fun.",
+        "metadata": {
+            "question": "What is Appshala?",
+            "category": "general",
+            "tags": [
+                "appshala",
+                "overview",
+                "learning",
+                "anganwadi"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_001_v2",
+        "text": "Appshala is an Anganwadi learning platform that combines Jadui Pitara and Aadharshila content with videos, 3D visuals, and AR so teachers can teach more easily and children can understand better.",
+        "metadata": {
+            "question": "Appshala kya hai?",
+            "category": "general",
+            "tags": [
+                "appshala",
+                "overview",
+                "learning",
+                "anganwadi"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_001_v3",
+        "text": "Appshala is a digital teaching tool for Anganwadi centres. It supports activity-based learning through ready-made videos, 3D models, and AR experiences built around Jadui Pitara and Aadharshila content.",
+        "metadata": {
+            "question": "Tell me about Appshala.",
+            "category": "general",
+            "tags": [
+                "appshala",
+                "overview",
+                "learning",
+                "anganwadi"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_001_v4",
+        "text": "Appshala helps Anganwadi teachers deliver lessons with ready-made multimedia content. It connects curriculum material with videos, 3D models, and AR to make classroom learning more engaging.",
+        "metadata": {
+            "question": "What does Appshala do?",
+            "category": "general",
+            "tags": [
+                "appshala",
+                "overview",
+                "learning",
+                "anganwadi"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_002_v1",
+        "text": "Appshala has two apps: the Curriculum App (Anukramaa) for daily teaching and the AR App (Manorama) for interactive 3D learning.",
+        "metadata": {
+            "question": "How many apps are there in Appshala?",
+            "category": "general",
+            "tags": [
+                "apps",
+                "anukramaa",
+                "manorama",
+                "curriculum",
+                "ar"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_002_v2",
+        "text": "There are two apps in Appshala: Curriculum App (Anukramaa) for daily teaching, and AR App (Manorama) for 3D and interactive learning.",
+        "metadata": {
+            "question": "Appshala me kitne apps hain?",
+            "category": "general",
+            "tags": [
+                "apps",
+                "anukramaa",
+                "manorama",
+                "curriculum",
+                "ar"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_002_v3",
+        "text": "The two Appshala apps are Anukramaa, which is used for day-to-day curriculum sessions, and Manorama, which is used for AR-based and visual learning.",
+        "metadata": {
+            "question": "What are the two Appshala apps?",
+            "category": "general",
+            "tags": [
+                "apps",
+                "anukramaa",
+                "manorama",
+                "curriculum",
+                "ar"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_002_v4",
+        "text": "Appshala includes two main apps. Anukramaa is the Curriculum App for structured teaching, and Manorama is the AR App for interactive learning with 3D content.",
+        "metadata": {
+            "question": "Which apps come under Appshala?",
+            "category": "general",
+            "tags": [
+                "apps",
+                "anukramaa",
+                "manorama",
+                "curriculum",
+                "ar"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_003_v1",
+        "text": "The Curriculum App (Anukramaa) works on both tablet and TV, while the AR App (Manorama) works only on tablet.",
+        "metadata": {
+            "question": "Where do Appshala apps work?",
+            "category": "technical",
+            "tags": [
+                "device",
+                "tablet",
+                "tv",
+                "compatibility"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_003_v2",
+        "text": "Anukramaa works on both tablet and TV. Manorama works only on tablet because AR features need the tablet camera and device support.",
+        "metadata": {
+            "question": "Appshala app tablet pe chalega ya TV pe?",
+            "category": "technical",
+            "tags": [
+                "device",
+                "tablet",
+                "tv",
+                "compatibility"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_003_v3",
+        "text": "Anukramaa can be used on a tablet or on TV through mirroring. Manorama is designed to run on a tablet only.",
+        "metadata": {
+            "question": "On which device do the Appshala apps run?",
+            "category": "technical",
+            "tags": [
+                "device",
+                "tablet",
+                "tv",
+                "compatibility"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_003_v4",
+        "text": "Yes, but not in the same way. The Curriculum App runs on tablet and TV, whereas the AR App is tablet-only.",
+        "metadata": {
+            "question": "Can I use Appshala on TV and tablet?",
+            "category": "technical",
+            "tags": [
+                "device",
+                "tablet",
+                "tv",
+                "compatibility"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_004_v1",
+        "text": "Connect the tablet to the TV using screen mirroring. Then open the Curriculum App on the tablet so children can view the lesson clearly on the larger screen.",
+        "metadata": {
+            "question": "How to connect the tablet to the TV?",
+            "category": "technical",
+            "tags": [
+                "tv",
+                "screen mirroring",
+                "setup",
+                "tablet"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_004_v2",
+        "text": "Use screen mirroring to connect the tablet to the TV. After that, open the Curriculum App on the tablet and the teaching content will appear on the TV screen.",
+        "metadata": {
+            "question": "Tablet ko TV se kaise connect kare?",
+            "category": "technical",
+            "tags": [
+                "tv",
+                "screen mirroring",
+                "setup",
+                "tablet"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_004_v3",
+        "text": "Turn on screen mirroring between the tablet and TV, then launch the Curriculum App. The session will be visible on the TV for better classroom viewing.",
+        "metadata": {
+            "question": "How do I display the tablet on TV?",
+            "category": "technical",
+            "tags": [
+                "tv",
+                "screen mirroring",
+                "setup",
+                "tablet"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_004_v4",
+        "text": "You can mirror the tablet screen to the TV and then start the Curriculum App. This lets children watch stories, rhymes, and activities on a bigger display.",
+        "metadata": {
+            "question": "How can the lesson play on the TV?",
+            "category": "technical",
+            "tags": [
+                "tv",
+                "screen mirroring",
+                "setup",
+                "tablet"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_005_v1",
+        "text": "Enter your AWC ID and password, then press 'Play Online'. The login details are already provided to the centre.",
+        "metadata": {
+            "question": "How to log in to the Appshala apps?",
+            "category": "account",
+            "tags": [
+                "login",
+                "awc id",
+                "authentication",
+                "play online"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_005_v2",
+        "text": "Use the AWC ID and password given to you, enter them in the app, and tap 'Play Online' to sign in.",
+        "metadata": {
+            "question": "Appshala login kaise kare?",
+            "category": "account",
+            "tags": [
+                "login",
+                "awc id",
+                "authentication",
+                "play online"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_005_v3",
+        "text": "To log in, type your AWC ID and password and then select 'Play Online'. Once the details are correct, the app will open normally.",
+        "metadata": {
+            "question": "How do I sign in to Appshala?",
+            "category": "account",
+            "tags": [
+                "login",
+                "awc id",
+                "authentication",
+                "play online"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_005_v4",
+        "text": "You need the AWC ID and password provided for your centre. After entering them, tap 'Play Online' to access the app.",
+        "metadata": {
+            "question": "What login details are needed for Appshala?",
+            "category": "account",
+            "tags": [
+                "login",
+                "awc id",
+                "authentication",
+                "play online"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_006_v1",
+        "text": "The app already shows the plan week-wise and day-wise, so you just need to follow the sequence shown on screen.",
+        "metadata": {
+            "question": "How will I know what to teach every day?",
+            "category": "usage",
+            "tags": [
+                "schedule",
+                "teaching plan",
+                "week-wise",
+                "day-wise"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_006_v2",
+        "text": "The app gives a clear week-wise and day-wise teaching plan. You do not need to decide content separately; just follow the app schedule.",
+        "metadata": {
+            "question": "Daily kya padhana hai kaise pata chalega?",
+            "category": "usage",
+            "tags": [
+                "schedule",
+                "teaching plan",
+                "week-wise",
+                "day-wise"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_006_v3",
+        "text": "Open the app and it will show the lesson for the current day in order. The plan is already organized week by week and day by day.",
+        "metadata": {
+            "question": "How do I find today's lesson?",
+            "category": "usage",
+            "tags": [
+                "schedule",
+                "teaching plan",
+                "week-wise",
+                "day-wise"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_006_v4",
+        "text": "The daily and weekly teaching sequence is built into the app. It tells you exactly what to teach on each day.",
+        "metadata": {
+            "question": "Where is the daily teaching plan in Appshala?",
+            "category": "usage",
+            "tags": [
+                "schedule",
+                "teaching plan",
+                "week-wise",
+                "day-wise"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_007_v1",
+        "text": "Every day, connect the tablet to the TV, open the Curriculum App (Anukramaa), and press 'Start Session'. The story, rhyme, and activity for that day will play automatically, and you can replay them if needed.",
+        "metadata": {
+            "question": "How to use it daily?",
+            "category": "usage",
+            "tags": [
+                "daily usage",
+                "session",
+                "workflow",
+                "start session"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_007_v2",
+        "text": "Each day, mirror the tablet to the TV, open Anukramaa, and tap 'Start Session'. The day’s lesson will start automatically and can be repeated whenever required.",
+        "metadata": {
+            "question": "Roz Appshala kaise chalaye?",
+            "category": "usage",
+            "tags": [
+                "daily usage",
+                "session",
+                "workflow",
+                "start session"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_007_v3",
+        "text": "Start by connecting the tablet to the TV, then open the Curriculum App and begin the session. The app will play the day’s content in the correct order without extra setup.",
+        "metadata": {
+            "question": "What is the daily workflow?",
+            "category": "usage",
+            "tags": [
+                "daily usage",
+                "session",
+                "workflow",
+                "start session"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_007_v4",
+        "text": "Use the tablet, connect it to the TV, open Anukramaa, and tap 'Start Session'. The lesson package for that day will run automatically, including story, rhyme, and activity.",
+        "metadata": {
+            "question": "How should I run the app each day?",
+            "category": "usage",
+            "tags": [
+                "daily usage",
+                "session",
+                "workflow",
+                "start session"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_008_v1",
+        "text": "Each day includes a story, a rhyme, and an activity, all shown through videos to make the lesson easier to follow.",
+        "metadata": {
+            "question": "What happens in one day?",
+            "category": "usage",
+            "tags": [
+                "daily content",
+                "story",
+                "rhyme",
+                "activity"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_008_v2",
+        "text": "A daily session normally includes a story, a rhyme, and an activity. The app presents everything through video so the teacher can run the class smoothly.",
+        "metadata": {
+            "question": "Ek din me kya hota hai?",
+            "category": "usage",
+            "tags": [
+                "daily content",
+                "story",
+                "rhyme",
+                "activity"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_008_v3",
+        "text": "One day’s lesson is made up of three parts: story, rhyme, and activity. These are displayed in video format for easy classroom use.",
+        "metadata": {
+            "question": "What does a single day session contain?",
+            "category": "usage",
+            "tags": [
+                "daily content",
+                "story",
+                "rhyme",
+                "activity"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_008_v4",
+        "text": "The daily package contains a story, a rhyme, and an activity. Everything is already arranged inside the app and shown through videos.",
+        "metadata": {
+            "question": "What content is included daily?",
+            "category": "usage",
+            "tags": [
+                "daily content",
+                "story",
+                "rhyme",
+                "activity"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_009_v1",
+        "text": "Use the 'Jadui Pitara' button in the curriculum app to see which items are needed. Take out those items and let children handle them while learning.",
+        "metadata": {
+            "question": "How to use Jadui Pitara?",
+            "category": "usage",
+            "tags": [
+                "jadui pitara",
+                "materials",
+                "activity",
+                "button"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_009_v2",
+        "text": "Open the relevant video in the Curriculum App and tap the 'Jadui Pitara' button. It will show the items you need for that lesson, so you can prepare them in advance.",
+        "metadata": {
+            "question": "Jadui Pitara ka use kaise kare?",
+            "category": "usage",
+            "tags": [
+                "jadui pitara",
+                "materials",
+                "activity",
+                "button"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_009_v3",
+        "text": "The app shows the required items through the 'Jadui Pitara' button. Keep those materials ready and involve the children with the physical objects during the activity.",
+        "metadata": {
+            "question": "How do I know which Jadui Pitara items to take out?",
+            "category": "usage",
+            "tags": [
+                "jadui pitara",
+                "materials",
+                "activity",
+                "button"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_009_v4",
+        "text": "The curriculum videos guide you through the 'Jadui Pitara' section and show the materials needed. This helps the teacher prepare and use the correct learning items.",
+        "metadata": {
+            "question": "Where is Jadui Pitara used in the app?",
+            "category": "usage",
+            "tags": [
+                "jadui pitara",
+                "materials",
+                "activity",
+                "button"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_010_v1",
+        "text": "AR, or Augmented Reality, shows 3D objects as if they are really present in front of you. For example, an animal can appear in the classroom.",
+        "metadata": {
+            "question": "What is AR?",
+            "category": "concept",
+            "tags": [
+                "ar",
+                "3d",
+                "augmented reality",
+                "visuals"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_010_v2",
+        "text": "AR means Augmented Reality. It overlays digital 3D objects into the real environment, making it look like the object is present in the room.",
+        "metadata": {
+            "question": "AR kya hota hai?",
+            "category": "concept",
+            "tags": [
+                "ar",
+                "3d",
+                "augmented reality",
+                "visuals"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_010_v3",
+        "text": "AR lets you see 3D models in real space through the tablet. It makes learning more visual by placing virtual objects into the classroom environment.",
+        "metadata": {
+            "question": "Can you explain AR in Appshala?",
+            "category": "concept",
+            "tags": [
+                "ar",
+                "3d",
+                "augmented reality",
+                "visuals"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_010_v4",
+        "text": "AR creates the feeling that a digital object is physically in front of the child. This helps make lessons more interactive and memorable.",
+        "metadata": {
+            "question": "How does AR work in this app?",
+            "category": "concept",
+            "tags": [
+                "ar",
+                "3d",
+                "augmented reality",
+                "visuals"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_011_v1",
+        "text": "In Speak to Learn, the child speaks the name of an object and it appears on the screen. The same object can also be shown in real space using AR.",
+        "metadata": {
+            "question": "How does Speak to Learn work?",
+            "category": "features",
+            "tags": [
+                "speech",
+                "ar",
+                "interaction",
+                "speak to learn"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_011_v2",
+        "text": "The child says the object name aloud, and the app displays it on the screen. It can also be visualized in AR so the child can connect speech with the object.",
+        "metadata": {
+            "question": "Speak to Learn kaise chalta hai?",
+            "category": "features",
+            "tags": [
+                "speech",
+                "ar",
+                "interaction",
+                "speak to learn"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_011_v3",
+        "text": "Speak to Learn responds to the child’s spoken word by showing the matching object. This makes the learning process interactive and language-based.",
+        "metadata": {
+            "question": "What happens in Speak to Learn?",
+            "category": "features",
+            "tags": [
+                "speech",
+                "ar",
+                "interaction",
+                "speak to learn"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_011_v4",
+        "text": "The child says the name of the item, and the app shows the corresponding object. In AR mode, it can also appear as a 3D visual in the real environment.",
+        "metadata": {
+            "question": "How is the voice feature used?",
+            "category": "features",
+            "tags": [
+                "speech",
+                "ar",
+                "interaction",
+                "speak to learn"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_012_v1",
+        "text": "Go to Profile, change the language, and reload the app to apply the new setting.",
+        "metadata": {
+            "question": "How to change the language?",
+            "category": "settings",
+            "tags": [
+                "language",
+                "settings",
+                "reload"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_012_v2",
+        "text": "Open Profile, select the language you want, and then reload the app so the change takes effect.",
+        "metadata": {
+            "question": "Language change kaise kare?",
+            "category": "settings",
+            "tags": [
+                "language",
+                "settings",
+                "reload"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_012_v3",
+        "text": "Visit the Profile section, choose the preferred language, and restart or reload the app to update the display.",
+        "metadata": {
+            "question": "How do I switch language?",
+            "category": "settings",
+            "tags": [
+                "language",
+                "settings",
+                "reload"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_012_v4",
+        "text": "Check the Profile section, select the correct language, and reload the app. If the app is still open in the old language, a refresh is usually needed.",
+        "metadata": {
+            "question": "App language not changing?",
+            "category": "settings",
+            "tags": [
+                "language",
+                "settings",
+                "reload"
+            ],
+            "priority": 2
+        }
+    },
+    {
+        "id": "faq_013_v1",
+        "text": "First check the internet connection. Then close the app completely and open it again. In many cases, this solves the issue.",
+        "metadata": {
+            "question": "What to do if the app or video is not working?",
+            "category": "troubleshooting",
+            "tags": [
+                "error",
+                "internet",
+                "fix",
+                "video"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_013_v2",
+        "text": "Check whether the internet is working, then close and reopen the app. If the problem continues, try restarting the device as well.",
+        "metadata": {
+            "question": "App ya video nahi chal raha to kya kare?",
+            "category": "troubleshooting",
+            "tags": [
+                "error",
+                "internet",
+                "fix",
+                "video"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_013_v3",
+        "text": "If a video or app screen is not loading, check the network first and then relaunch the app. Most basic issues are solved by reconnecting and reopening.",
+        "metadata": {
+            "question": "How do I fix playback problems?",
+            "category": "troubleshooting",
+            "tags": [
+                "error",
+                "internet",
+                "fix",
+                "video"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_013_v4",
+        "text": "Usually the issue is due to internet connectivity or a temporary app glitch. Verify the connection, close the app, and start it again.",
+        "metadata": {
+            "question": "Why is the app not opening properly?",
+            "category": "troubleshooting",
+            "tags": [
+                "error",
+                "internet",
+                "fix",
+                "video"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_014_v1",
+        "text": "Everything is prepared in advance, so teaching becomes easier. It saves time, reduces effort, and helps children stay more interested and attentive.",
+        "metadata": {
+            "question": "How does this help the Sevika (teacher)?",
+            "category": "benefits",
+            "tags": [
+                "teacher",
+                "benefits",
+                "efficiency",
+                "engagement"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_014_v2",
+        "text": "The app gives ready-to-use content, which makes planning easier for the teacher. It saves time in class and keeps children engaged through visual learning.",
+        "metadata": {
+            "question": "Sevika ko isse kya fayda hai?",
+            "category": "benefits",
+            "tags": [
+                "teacher",
+                "benefits",
+                "efficiency",
+                "engagement"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_014_v3",
+        "text": "Appshala helps the Sevika by organizing lessons beforehand and reducing preparation work. It makes daily teaching smoother and more interactive for children.",
+        "metadata": {
+            "question": "How does Appshala support the teacher?",
+            "category": "benefits",
+            "tags": [
+                "teacher",
+                "benefits",
+                "efficiency",
+                "engagement"
+            ],
+            "priority": 1
+        }
+    },
+    {
+        "id": "faq_014_v4",
+        "text": "It removes the need to prepare everything from scratch. The teacher gets structured content, saves time, and can focus more on guiding and engaging the children.",
+        "metadata": {
+            "question": "Why is this useful for Anganwadi teachers?",
+            "category": "benefits",
+            "tags": [
+                "teacher",
+                "benefits",
+                "efficiency",
+                "engagement"
+            ],
+            "priority": 1
+        }
+    }
+]
